@@ -7,8 +7,8 @@
 *.idx
 data/processed-data/adipo_3d
 data/processed-data/undifferentiated
-.RData
-.Rhistory
-.Rproj.user/
-.RDataTmp
+*.RData
+*.Rhistory
+*.Rproj.user/
+*.RDataTmp
 docs/troubleshooting.md

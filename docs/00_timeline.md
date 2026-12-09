@@ -36,3 +36,6 @@
 #### 11th September 2026
 - Setup R and Quarto on VS Code
 - Completed downstream processing of Undifferentiated library
+
+#### 8th December 2026
+- Resuming the project
